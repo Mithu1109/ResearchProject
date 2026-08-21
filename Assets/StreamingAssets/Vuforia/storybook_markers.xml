@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="Juice" size="10.000000 10.000000" />
+    <ImageTarget name="cake" size="10.000000 14.144272" />
+    <ImageTarget name="Time" size="10.000000 10.000000" />
+    <ImageTarget name="scale_marker" size="10.000000 14.144272" />
+  </Tracking>
+</QCARConfig>
